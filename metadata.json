@@ -1,0 +1,6 @@
+{
+  "name": "Detalhes da Compra - Pedido HOZOISJLT",
+  "description": "Página de confirmação e acompanhamento de pedido com detalhes do pagamento, galeria do produto e linha do tempo de entrega.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
